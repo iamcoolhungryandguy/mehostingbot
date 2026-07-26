@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "crimsoncraftsmp.aternos.me",
+    "ip": "CrimsonCraftSMP.aternos.me",
     "port": 12551,
     "version": "",
     "try-creative": false
